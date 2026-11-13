@@ -1,0 +1,7 @@
+.gradle/
+.gradle-user-home/
+build/
+bin/
+.idea/
+*.iml
+.DS_Store
