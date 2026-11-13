@@ -138,7 +138,7 @@ un workflow que construya y pruebe el proyecto. Revisen dónde aparece el
 botón para iniciarlo y qué información ofrece su ejecución.
 
 Para que GitHub muestre el botón, el archivo debe existir en la rama
-predeterminada de **su copia**. Como `main` está protegida, hablen con la
+predeterminada de **su copia**. Si `main` está protegida, hablen con la
 docente antes de integrar ese archivo mediante un PR revisado. Si no pueden
 hacerlo durante la práctica, expliquen el procedimiento y déjenlo pendiente.
 
