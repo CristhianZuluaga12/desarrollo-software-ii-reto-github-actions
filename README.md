@@ -9,7 +9,7 @@ La aplicación Java 21 permite consultar dos espacios, registrar reservas en mem
 - `ReservasService` valida el espacio y que el inicio sea anterior al fin, pero **todavía permite reservas que se cruzan**.
 - `ClimaClient` hace una solicitud HTTP real; `/clima` devuelve la respuesta JSON sin procesarla y responde 503 ante fallos de conexión o respuesta HTTP distinta de 200.
 - Existen pruebas iniciales; crear el workflow de GitHub Actions es parte del reto. La prueba del cliente utiliza un servidor local simulado, sin depender de la API externa.
-- **No se incluyen Dockerfile ni `/health`: son tareas del challenge.**
+- **El Dockerfile es parte del reto; `/health` es una extensión opcional.**
 
 ## Ejecutar el proyecto inicial
 
