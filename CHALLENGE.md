@@ -82,7 +82,11 @@ docker run --rm centro-misiones:1.0 Aurora 1000 400 601
 
 Esperen `APROBADA` y `RECHAZADA`. `--rm` elimina cada contenedor terminado, no la imagen. Expliquen qué representa la imagen, qué es un contenedor y por qué deben volver a construir la imagen después de cambiar el código.
 
+**Para explorar más:** el [README](README.md#quieren-ejecutar-la-imagen-de-un-compañero-en-otro-computador) explica de manera opcional cómo compartir la imagen con otro computador mediante un archivo o Docker Hub.
+
 ## 6. Exploren la API
+
+El [README](README.md#qué-aporta-la-api-de-la-nasa-y-cómo-la-consultamos) explica la dirección, la estructura del JSON, qué muestra el programa y la diferencia entre consulta real y prueba simulada.
 
 Ejecuten `java -cp build/classes/java/main CentroControl --galeria` y revisen el JSON. Identifiquen en `GaleriaNasa` la dirección, método HTTP, tiempo de espera y comprobación del código de respuesta. Expliquen por qué la prueba usa un servidor local y qué ocurre si la API no responde. Si no hay internet, registren que la consulta real no se comprobó y ejecuten la prueba simulada; no confundan ambas evidencias.
 
